@@ -1,8 +1,13 @@
 <p align="center">
-  <img src="vita/sce_sys/icon0.png" width="128" height="128" alt="YMVita icon" />
+  <img src="assets/banner.png" width="100%" alt="YMVita banner" />
 </p>
 
-<h1 align="center">YMVita</h1>
+<p align="center">
+  <img src="https://img.shields.io/badge/PS%20Vita-Homebrew-0E0E0E?style=for-the-badge&logo=playstation&logoColor=white" alt="PS Vita Homebrew" />
+  <a href="https://github.com/kyoJisin/YMVita/releases"><img src="https://img.shields.io/badge/Version-v0.3.0--pre-222222?style=for-the-badge" alt="Version v0.3.0-pre" /></a>
+  <img src="https://img.shields.io/badge/Built%20with-Gemini%20%26%20Claude-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Built with Gemini & Claude" />
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-3A3A3A?style=for-the-badge" alt="MIT License" /></a>
+</p>
 
 <p align="center">
   <b>Автономный клиент Яндекс Музыки для PlayStation Vita</b><br/>
