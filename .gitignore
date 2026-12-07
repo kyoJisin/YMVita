@@ -1,0 +1,33 @@
+# Legacy PC backend & top-level build artifacts (not part of standalone Vita repo)
+/backend/
+/build/
+/dist/
+
+# Vita build outputs & local backups
+/vita/build/
+/vita/src.bak-v1/
+*.o
+*.obj
+*.old
+*.elf
+*.velf
+*.bin
+!vita/assets/font_atlas.bin
+vita/assets/*.ttf
+vita/assets/font_atlas.png
+*.sfo
+*.vpk
+
+# Secrets, logs, crash dumps
+config.json
+token.txt
+.env
+*.log
+*.psp2dmp
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.vscode/
